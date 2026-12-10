@@ -1,0 +1,5 @@
+data/ 
+*.csv 
+*.pkl 
+*.parquet 
+.ipynb_checkpoints/ 
