@@ -28,7 +28,9 @@ Binary classification: predict `TARGET` (1 = payment difficulties). Only ~8% of 
 - Default rate falls steadily with age: ~11.5% (20-30) to ~4.9% (60-70)
 - Lower education levels default more often (10.9% vs 5.4% for higher education)
 - Ratio features (credit/income, annuity/income, external score combinations) gave the largest single gain
-- A 60% missing-value filter was silently removing the credit card features; relaxing it fixed this
+- 10 of the top 15 features by gain are engineered, led by `EXT_SOURCE_MEAN`, `CREDIT_TERM` and `INST_LATE_RATIO`, drawn from the main table, bureau, previous applications, installments and POS cash
+- `EXT_SOURCE_MEAN` alone carries roughly 6x the gain of the next feature
+- A 60% missing-value filter was silently removing the credit card features; relaxing it fixed this (+0.0014 AUC)
 
 ## Charts
 ![Default rate by age](age_default_rate.png)
